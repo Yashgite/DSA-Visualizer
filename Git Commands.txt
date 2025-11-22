@@ -1,0 +1,36 @@
+Summary of Commands:
+
+Initialize Git (if needed):
+git init
+
+Add Files:
+git add .
+
+Commit Files:
+git commit -m "Initial commit"
+
+Add Remote:
+git remote add origin https://github.com/username/repository-name.git
+
+Push Code:
+git push -u origin main
+
+Additional Tips:
+Authentication:
+You might be prompted to enter your GitHub username and password or a personal access
+token (especially if you're using HTTPS). For SSH, ensure your SSH keys are set up.
+
+Updating the Repository:
+When you make changes in your project, you can commit them and push with:
+
+git add .
+git commit -m "Your update message"
+git push
+
+Creating a README:
+If you didn't initialize your GitHub repository with a README, consider adding one locally:
+
+echo "# My Project" >> README.md
+git add README.md
+git commit -m "Add README"
+git push
